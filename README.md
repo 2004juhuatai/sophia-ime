@@ -53,14 +53,13 @@ Sophia 的定位是**带英文辅助显示的中文拼音输入法**，而不是
 
 ## 软件界面截图
 
-下列截图来自本地验证环境，展示 Sophia 的候选输入、设置与关于 / 反馈界面。仓库内相应文件位于 `docs/screenshots/` 目录。
+下列截图来自本地验证环境，展示 Sophia 的候选输入、设置与关于界面。仓库内相应文件位于 `docs/screenshots/` 目录。
 
 | 界面 | 仓库内相对路径 | 说明 |
 | --- | --- | --- |
 | 中文候选与英文辅助 | `docs/screenshots/01-candidates-english-aux.png` | 纵向中文候选，逐行显示英文释义 / 词性 / UK IPA |
 | 设置 · 输入 | `docs/screenshots/02-settings-input.png` | 输入方案、界面语言、双拼方案等选项 |
-| 关于 | `docs/screenshots/03-about.png` | 名称标识、当前版本、许可协议与隐私政策入口，以及帮助与反馈区 |
-| 帮助与反馈 | `docs/screenshots/04-support-feedback.png` | 中文反馈卡片与 Telegram 社区卡片 |
+| 关于 | `docs/screenshots/03-about.png` | 名称标识、当前版本、许可协议与隐私政策入口，以及帮助与反馈 / Telegram 社区区 |
 
 ## 当前项目状态
 
